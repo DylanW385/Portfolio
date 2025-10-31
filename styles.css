@@ -1,0 +1,52 @@
+h1{
+    font-family: 'Bitcount Grid Single', monospace;
+    font-size: 36px;
+    margin: 0;
+    color: white;
+    font-weight: 250;
+    
+}
+main{
+    margin: 0px;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: rgb(183, 208, 230);
+    text-align: center;
+    padding-top: 30px;
+}
+header{
+    height: 20px;
+}
+ul{
+    list-style-type: none;
+}
+.nav-bar{
+    display: flex;
+    justify-content: center;
+    padding: 2%;
+    margin: 20px;
+    justify-content: space-between;
+}
+
+.contacts-list{
+    display: inline-block;
+    align-items: center;
+    list-style-type: none;
+}
+
+.social-links-index a img{
+    width: 40px;
+    height: 40px;
+    margin: 10px;
+    cursor: pointer;
+}
+.social-links-index img:hover{
+    transform: scale(1.2);
+    transition: transform 0.2s;
+}
+
+#certificates-section .html-css-cert img{
+    width: calc(100% / 3);
+    height: auto;
+    margin: 70px;
+}
